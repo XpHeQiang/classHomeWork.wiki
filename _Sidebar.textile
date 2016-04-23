@@ -1,0 +1,253 @@
+/**
+ * Created by He on 2016/4/22.
+ */
+
+//1.找出1-100之内有多少个偶数，输出这些偶数，并输出它们的和是多少？
+function evenNumber()
+{
+    var i= 1,sum=0;
+    document.write("偶数是：<br/>");
+    while(i<=100)
+    {
+        if(i%2==0)
+        {
+            sum+=i;
+            document.write(i+"\n");
+        }
+        i++;
+    }
+    document.write("<br/>"+"它们的和是:"+sum);
+}
+
+
+//2.找出100--999里面有多少个水仙花数，分别输出这些水仙花数？（153=1*1*1+5*5*5+3*3*3）
+function outPutFlower()
+{
+    var i, j, k,num;
+    document.write("水仙花数:<br/>");
+    for(i=1;i<=9;i++)
+    {
+        for(j=0;j<=9;j++)
+        {
+            for(k=0;k<=9;k++)
+            {
+                num=i*100+j*10+k;
+                if(num==i*i*i+j*j*j+k*k*k)
+                {
+                    document.write(num+"\n");
+                }
+
+            }
+        }
+    }
+
+}
+
+
+//3.猴子吃桃问题：猴子第一天摘下若干个桃子，当即吃了一半，还不过瘾，又多吃了一个第二天早上又将剩下的桃子吃掉一半，又多吃了一个。
+//
+//以后每天早上都吃了前一天剩下的一半零一个。
+//
+//到第10天早上想再吃时，见只剩下一个桃子了。求第一天共摘了多少。
+function monkeyEatPeach()
+{
+    var peachNum=1;
+    for(var i=1;i<=9;i++)
+    {
+        peachNum=2*peachNum+2;
+    }
+    document.write("第一天共摘了"+peachNum);
+}
+
+//4.题目：有一分数序列：2/1，3/2，5/3，8/5，13/8，21/13...求出这个数列的前20项之和。
+function beforeSum()
+{
+    var fenMu=1,fenZi=2,sum= 0, a;
+    for(var i=1;i<=20;i++)
+    {
+        a=fenZi;
+        sum+=fenZi/fenMu;
+        fenZi=fenMu+fenZi;
+        fenMu=a;
+    }
+    document.write("这个数列的前20项之和为:"+sum);
+}
+
+
+//5.小球从100米掉落，弹起到50米，然后再掉落，弹到25米，后弹10次以，小球经过的路径是多少米(截止第10次弹地)
+function isWhatRice()
+{
+    var allRice=0,rice=100;
+    for(var i=1;i<=10;i++)
+    {
+        allRice+=rice;
+        rice=rice/2;
+    }
+    document.write("小球经过的路径是"+allRice);
+}
+
+//
+//6.有一队兵，他想知道有多少人，便让士兵排队报数：按从1至5报数，最末一个士兵报的数为1；按从1至6报数，最末一个士兵报的数为5；
+//
+//按从1至7报数，最末一个士兵报的数为4；最后再按从1至11报数，最末一个士兵报的数为10。编程求韩信至少有多少兵？
+
+
+
+
+//1.99乘法表
+function nineNine()
+{
+    var ji;
+    for(var i=1;i<=9;i++)
+    {
+        for(var j=1;j<=i;j++)
+        {
+            ji=i*j;
+            document.write(i+"*"+j+"="+ji+"\t");
+        }
+        document.write("<br/>");
+    }
+}
+
+//2.等腰三角形
+function dengYaoSanJiaoXin()
+{
+    //var lie=parseInt(window.prompt("请输入等腰三角形lie"));
+    var hang=parseInt(window.prompt("请输入等腰三角形行"));
+    var lie=hang*2+1;
+    var a=parseInt(lie/2),b=1;
+    if(hang>1) {
+        for (var i = 1; i <= hang; i++) {
+            for (var j = a; j >= 1; j--) {
+                document.write("&nbsp;");
+            }
+            for (var k = 1; k <= b; k++) {
+                document.write("×");
+            }
+            for (var n = 1; n <= a; n++) {
+                document.write("&nbsp");
+            }
+            b = b + 2;
+            a--;
+            document.write("<br/>");
+        }
+    }
+    else{
+        alert("请输入大于等于2的行数!!!");
+    }
+}
+
+//3.菱形
+function lingXing()
+{
+    var hang=parseInt(window.prompt("请输入等腰三角形行"));
+    var lie=hang*2+1;
+    var a=parseInt(lie/2),b= 1,c= 1,d=lie-2;
+    if(hang>1) {
+        for (var i = 1; i <= hang; i++) {
+            for (var j = a; j >= 1; j--) {
+                document.write("&nbsp;");
+            }
+            for (var k = 1; k <= b; k++) {
+                document.write("×");
+            }
+            for (var n = 1; n <= a; n++) {
+                document.write("&nbsp");
+            }
+            b = b + 2;
+            a--;
+            document.write("<br/>");
+        }
+        for (var p = 1; p <= hang - 1; p++) {
+            document.write("&nbsp;");
+            for (var h = 1; h <= c; h++) {
+                document.write("&nbsp;");
+            }
+            for (var x = 1; x <= d - 2; x++) {
+                document.write("×");
+            }
+            for (var y = c; y >= 1; y--) {
+                document.write("&nbsp");
+            }
+            b += 2;
+            d -= 2;
+            a--;
+            c++;
+
+            document.write("<br/>");
+        }
+    }
+    else{
+        alert("请输入大于等于2的行数!!!");
+    }
+
+}
+
+//4.空心菱形
+function kongXinLingXing()
+{
+    var hang=parseInt(window.prompt("请输入等腰三角形行"));
+    var lie=hang*2+1;
+    var a=parseInt(lie/2),b= 1,c=0,d=lie-6,y=1;
+    //上半部分
+    if(hang>1) {
+        for (var i = 1; i <= hang; i++) {
+            for (var j = a; j >= 1; j--) {
+                document.write("&nbsp;");
+            }
+            //for(var k=1;k<=b;k++)
+            //{
+            document.write("×");
+            //}
+            if (b > 2) {
+                for (var k = 1; k < c; k++) {
+                    document.write("&nbsp;");
+                }
+                document.write("×");
+            }
+
+            for (var n = 1; n <= a; n++) {
+                document.write("&nbsp");
+            }
+            b = b + 2;
+            a--;
+            c += 2;
+            document.write("<br/>");
+        }
+        //下半部分
+        for (var p = 1; p <= hang - 1; p++) {
+            document.write("&nbsp;");
+            for (var h = 1; h <= y; h++) {
+                document.write("&nbsp;");
+            }
+            document.write("×");
+            if (d >= 1) {
+                for (var x = 1; x <= d; x++) {
+                    document.write("&nbsp");
+                }
+                document.write("×");
+            }
+            for (var z = c; z >= 1; z--) {
+                document.write("&nbsp");
+            }
+            b += 2;
+            d -= 2;
+            a--;
+            c++;
+            y++;
+            document.write("<br/>");
+        }
+    }
+    else{
+        alert("请输入大于等于2的行数!!!");
+    }
+}
+
+
+//5.有30个人，其中有男人、女人和小孩，在一家饭馆里吃饭 共花了500元，每个男人各花30元，每个女人各花20元，每个小孩各花10元，
+//
+//问男人、女人和小孩各有几人？
+function peopleNum()
+{
+
+}
