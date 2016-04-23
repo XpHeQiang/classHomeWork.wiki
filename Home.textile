@@ -1,0 +1,51 @@
+<html>
+<head>
+    <title></title>
+    <meta charset="gbk" />
+    <link href="css/forClassHomeWork_css.css" rel="stylesheet" />
+</head>
+<body>
+    <h1>课后作业</h1>
+
+    <div>
+        <!--1.找出1-100之内有多少个偶数，输出这些偶数，并输出它们的和是多少？-->
+        1、<a href="#" onclick="evenNumber()">找出1-100之内有多少个偶数，输出这些偶数，并输出它们的和是多少？</a><br/><br/>
+
+
+        <!--2.找出100&#45;&#45;999里面有多少个水仙花数，分别输出这些水仙花数？（153=1*1*1+5*5*5+3*3*3）-->
+        2、<a href="#" onclick="outPutFlower()">出100--999里面有多少个水仙花数？</a><br/><br/>
+
+
+        <!--3.猴子吃桃问题：猴子第一天摘下若干个桃子，当即吃了一半，还不过瘾，又多吃了一个第二天早上又将剩下的桃子吃掉一半，又多吃了一个。-->
+
+        <!--以后每天早上都吃了前一天剩下的一半零一个。-->
+
+        <!--到第10天早上想再吃时，见只剩下一个桃子了。求第一天共摘了多少。-->
+        3、<a href="#" onclick="monkeyEatPeach()">猴子吃桃,求第一天共摘了多少?</a><br/><br/>
+
+
+        <!--4.题目：有一分数序列：2/1，3/2，5/3，8/5，13/8，21/13...求出这个数列的前20项之和。-->
+        4、<a href="#" onclick="beforeSum()">有一分数序列：2/1，3/2，5/3，8/5，13/8，21/13...求出这个数列的前20项之和是？</a><br/><br/>
+
+
+        <!--5.小球从100米掉落，弹起到50米，然后再掉落，弹到25米，弹10次以后，小球经过的路径是多少米(截止第10次弹地)-->
+        5、<a href="#" onclick="isWhatRice()">小球经过的路径是多少米？</a><br/><br/>
+
+        <!--99乘法表-->
+        5、<a href="#" onclick="nineNine()">99乘法表</a><br/><br/>
+
+
+        <!--等腰三角形-->
+        5、<a href="#" onclick="dengYaoSanJiaoXin()">等腰三角形</a><br/><br/>
+
+        <!--菱形-->
+        6、<a href="#" onclick="lingXing()">菱形</a><br/><br/>
+
+        <!--4.空心菱形-->
+        7、<a href="#" onclick="kongXinLingXing()">空心菱形</a><br/><br/>
+    </div>
+
+    <!--javascript-->
+    <script type="text/javascript" src="js/forClassHomeWork.js"></script>
+</body>
+</html>
